@@ -1,0 +1,16 @@
+{
+  "name": "vetto-studio",
+  "owner": {
+    "name": "Vetto team, Prosus"
+  },
+  "metadata": {
+    "description": "The one entry to production (step 5) in Vetto: pictures, video and landing pages, from a reference or from a brief, on YOUR own provider key."
+  },
+  "plugins": [
+    {
+      "name": "vetto-studio",
+      "source": "./",
+      "description": "The one entry to production (step 5) in Vetto: pictures, video and landing pages, from a reference or from a brief, on YOUR own provider key."
+    }
+  ]
+}

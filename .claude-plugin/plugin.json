@@ -1,0 +1,12 @@
+{
+  "name": "vetto-studio",
+  "version": "0.7.0",
+  "description": "The one entry to production (step 5) in Vetto: pictures, video and landing pages, from a reference or from a brief, on YOUR own provider key.",
+  "author": {
+    "name": "Vetto team, Prosus"
+  },
+  "keywords": [
+    "vetto",
+    "creative"
+  ]
+}
